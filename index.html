@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I am a teapot | Home</title>
+    <style>
+        :root {
+            --bg-main: #121417;
+            --bg-section: #1A1F2B;
+            --bg-card: #22283A;
+            --accent-lavender: #A78BFA;
+            --accent-blue: #60A5FA;
+            --accent-mint: #34D399;
+            --text-primary: #E5E7EB;
+            --text-secondary: #9CA3AF;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        nav {
+            padding: 1.5rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--bg-section);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-lavender);
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-blue);
+        }
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #A78BFA, #60A5FA);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .btn-main {
+            background-color: var(--accent-lavender);
+            color: var(--bg-main);
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-main:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(167, 139, 250, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">I am a teapot</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="vibecheck.html">Vibe Check</a>
+            <a href="results.html">My Stats</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Mental health, <br>but make it real.</h1>
+        <p class="subtitle">No fancy words, just real talk that hits different. We're the backup person you actually want to talk to. No cap.</p>
+        <a href="vibecheck.html" class="btn-main">Check in buddies</a>
+    </header>
+
+    <footer>
+        © 2026 I am a teapot. We don't ghost you.
+    </footer>
+
+    <script>
+        console.log("Welcome to I am a teapot - Vibe check initialized.");
+    </script>
+</body>
+</html>

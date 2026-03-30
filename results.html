@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Stats | I am a teapot</title>
+    <style>
+        :root {
+            --bg-main: #121417;
+            --bg-section: #1A1F2B;
+            --accent-mint: #34D399;
+            --accent-gold: #FBBF24;
+            --text-primary: #E5E7EB;
+            --text-secondary: #9CA3AF;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            font-family: sans-serif;
+            padding: 40px 10%;
+        }
+
+        .header { margin-bottom: 40px; }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: var(--bg-section);
+            padding: 25px;
+            border-radius: 16px;
+            border-left: 4px solid var(--accent-mint);
+        }
+
+        .stat-card.premium {
+            border-left-color: var(--accent-gold);
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 10px 0;
+            color: var(--text-primary);
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 40px;
+            color: #A78BFA;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Your Results</h1>
+        <p style="color: var(--text-secondary)">What the colors mean (it's not a stoplight, buddie).</p>
+    </div>
+
+    <div class="grid">
+        <div class="stat-card">
+            <div class="stat-label">Check-in Streak</div>
+            <div class="stat-value">5 Days</div>
+            <p style="color: var(--accent-mint); font-size: 0.9rem;">Ur doing great</p>
+        </div>
+
+        <div class="stat-card premium">
+            <div class="stat-label">Vibe Consistency</div>
+            <div class="stat-value">88%</div>
+            <p style="color: var(--accent-gold); font-size: 0.9rem;">Golden energy</p>
+        </div>
+    </div>
+
+    <a href="index.html" class="back-link">← Back to home</a>
+
+    <script>
+        window.onload = () => {
+            console.log("Results loaded. Looking good!");
+        };
+    </script>
+</body>
+</html>
